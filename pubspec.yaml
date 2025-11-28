@@ -1,0 +1,49 @@
+name: astronomyapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Base de datos
+  sqflite: ^2.3.3
+  path_provider: ^2.1.5
+  path: ^1.9.0
+
+  # Multimedia
+  image_picker: ^1.1.2
+  record: ^6.1.2
+  audioplayers: ^6.0.0
+
+  # Ubicación (GPS)
+  geolocator: ^12.0.0
+
+  # Mapas (si hay internet)
+  flutter_map: ^7.0.2
+  latlong2: ^0.9.1
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_lints: ^5.0.0
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/space.jpg"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/foto2x2.jpeg
+    - assets/space.jpg
